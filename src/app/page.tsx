@@ -4,7 +4,7 @@ import Profile from "@/components/Profile";
 // TODO: 아래는 모두 더미 값입니다. 실제 내용으로 교체하세요.
 const profile = {
   name: "책 쓰는 사서 연수",
-  bio: "한 줄 소개를 입력하세요",
+  bio: "밑줄 그은 문장을 일상과 잇습니다",
   imageUrl: "/profile-dummy.svg",
 };
 
