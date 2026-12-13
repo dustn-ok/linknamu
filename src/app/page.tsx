@@ -5,7 +5,7 @@ import Profile from "@/components/Profile";
 const profile = {
   name: "책 쓰는 사서 연수",
   bio: "밑줄 그은 문장을 일상과 잇습니다",
-  imageUrl: "/profile-dummy.svg",
+  imageUrl: "/profile_yeonsu.png",
 };
 
 const links = [
