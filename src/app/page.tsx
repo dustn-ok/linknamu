@@ -15,14 +15,14 @@ const links = [
 
 export default function Home() {
   return (
-    <main className="flex flex-1 flex-col items-center justify-center p-4">
-      <div className="flex w-full max-w-md flex-col items-center rounded-3xl border-2 border-foreground px-8 py-16">
+    <main className="flex flex-1 flex-col items-center justify-center px-7 py-16">
+      <div className="flex w-full max-w-sm flex-col items-center">
         <Profile
           name={profile.name}
           bio={profile.bio}
           imageUrl={profile.imageUrl}
         />
-        <ul className="mt-12 flex w-full flex-col gap-3">
+        <ul className="mt-11 flex w-full flex-col gap-4">
           {links.map((link) => (
             <li key={link.id}>
               <LinkCard title={link.title} url={link.url} icon={link.icon} />
