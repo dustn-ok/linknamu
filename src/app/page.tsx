@@ -1,3 +1,4 @@
+import GitHubIcon from "@/components/GitHubIcon";
 import LinkCard from "@/components/LinkCard";
 import Profile from "@/components/Profile";
 
@@ -9,7 +10,7 @@ const profile = {
 };
 
 const links = [
-  { id: "github", title: "GitHub", url: "https://github.com/dustn-ok" },
+  { id: "github", title: "GitHub", url: "https://github.com/dustn-ok", icon: <GitHubIcon /> },
 ];
 
 export default function Home() {
@@ -24,7 +25,7 @@ export default function Home() {
         <ul className="mt-12 flex w-full flex-col gap-3">
           {links.map((link) => (
             <li key={link.id}>
-              <LinkCard title={link.title} url={link.url} />
+              <LinkCard title={link.title} url={link.url} icon={link.icon} />
             </li>
           ))}
         </ul>
